@@ -25,6 +25,10 @@ import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import {Application} from './application.js';
 
+/* Prevent Webkit from stealing SIGUSR1, as GJS uses it for heap dumps */
+if (GLib.getenv('GJS_DEBUG_HEAP_OUTPUT'))
+    GLib.setenv('JSC_SIGNAL_FOR_GC', /* SIGUSR2 */ '12', /* overwrite */ true);
+
 pkg.initGettext();
 GLib.setenv('PULSE_PROP_application.icon_name', pkg.name, /* overwrite */ true);
 GLib.set_application_name(_('Sushi'));
