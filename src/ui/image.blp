@@ -1,9 +1,13 @@
 using Gtk 4.0;
+using Adw 1;
 
-template $Gjs_ImageRenderer: Picture {
-  content-fit: scale_down;
+template $Gjs_ImageRenderer: Adw.Bin {
   halign: center;
   valign: center;
+
+  child: Picture picture {
+    content-fit: scale_down;
+  };
 
   GestureClick {
     pressed => $_handleClick();
