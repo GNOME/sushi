@@ -3,9 +3,6 @@
     "runtime": "org.gnome.Platform",
     "runtime-version": "master",
     "sdk": "org.gnome.Sdk",
-    "sdk-extensions": [
-        "org.freedesktop.Sdk.Extension.rust-stable"
-    ],
     "command": "sushi",
     "cleanup": [
         "/include",
@@ -26,7 +23,6 @@
         "--filesystem=xdg-run/gvfsd"
     ],
     "build-options": {
-        "append-path": "/usr/lib/sdk/rust-stable/bin:",
         "build-args": [
             "--share=network"
         ]
