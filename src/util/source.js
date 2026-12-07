@@ -62,6 +62,7 @@ export class SourceId {
     }
 
     #internalAddTimeout(repeated, interval, fn) {
+        let sourceId = 0;
         const wrapper = () => {
             try {
                 fn();
@@ -69,14 +70,16 @@ export class SourceId {
                 console.warn(e);
                 // don't repeat call on exception
                 repeated = false;
+            } finally {
+                // fn callback can replace source, guard against that
+                if (!repeated && this.#id === sourceId)
+                    this.#id = 0;
             }
-            if (!repeated) {
-                this.#id = 0;
-                return GLib.SOURCE_REMOVE;
-            } else {
-                return GLib.SOURCE_CONTINUE;
-            }
+
+            return repeated ? GLib.SOURCE_CONTINUE : GLib.SOURCE_REMOVE;
         };
-        this.#replace(GLib.timeout_add(this.#priority, interval, wrapper));
+
+        sourceId = GLib.timeout_add(this.#priority, interval, wrapper);
+        this.#replace(sourceId);
     }
 }
