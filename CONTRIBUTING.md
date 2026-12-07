@@ -19,6 +19,13 @@ $ meson compile -C builddir devel
 foundry run -- env SUSHI_PERSIST=1 /app/libexec/org.gnome.NautilusPreviewer.Devel
 ```
 
+### Flatpak via CLI
+
+```sh
+flatpak-builder --user --install --force-clean --disable-rofiles-fuse --ccache --disable-updates build-flatpak flatpak/org.gnome.NautilusPreviewer.json
+flatpak run --user --env=SUSHI_PERSIST=1 --command=/app/libexec/org.gnome.NautilusPreviewer.Devel org.gnome.NautilusPreviewer.Devel
+```
+
 ### From Builder
 
 After opening the project in Builder, do the following:
