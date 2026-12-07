@@ -5,7 +5,6 @@
  */
 
 import Adw from 'gi://Adw';
-import GioUnix from 'gi://GioUnix';
 import GLib from 'gi://GLib';
 import GObject from 'gi://GObject';
 import PapersDocument from 'gi://PapersDocument';
@@ -123,9 +122,23 @@ export const Klass = class PdfRenderer extends Adw.Bin {
 };
 
 const getPaperTypes = () => {
-    const appInfo = GioUnix.DesktopAppInfo.new('org.gnome.Papers.desktop');
-    // Papers might not be installed, fallback to only PDF
-    let contentTypes = appInfo?.get_supported_types() ?? ['application/pdf'];
+    function _fromDesktopFile() {
+        /* With only the library present (e.g. in Flatpak), GDesktopAppInfo
+         * ignores the Papers .desktop file, so read it manually instead */
+        try {
+            const papers_desktop = 'applications/org.gnome.Papers.desktop';
+            const keyFile = new GLib.KeyFile();
+            keyFile.load_from_data_dirs(papers_desktop, GLib.KeyFileFlags.NONE);
+            return keyFile.get_string_list(
+                GLib.KEY_FILE_DESKTOP_GROUP,
+                GLib.KEY_FILE_DESKTOP_KEY_MIME_TYPE
+            );
+        } catch {
+            return null;
+        }
+    }
+
+    let contentTypes = _fromDesktopFile() ?? ['application/pdf'];
 
     const TIFF_CONTENT_TYPE = 'image/tiff';
     if (Image.contentTypes.includes(TIFF_CONTENT_TYPE))
