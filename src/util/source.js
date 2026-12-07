@@ -63,7 +63,13 @@ export class SourceId {
 
     #internalAddTimeout(repeated, interval, fn) {
         const wrapper = () => {
-            fn();
+            try {
+                fn();
+            } catch (e) {
+                console.warn(e);
+                // don't repeat call on exception
+                repeated = false;
+            }
             if (!repeated) {
                 this.#id = 0;
                 return GLib.SOURCE_REMOVE;
