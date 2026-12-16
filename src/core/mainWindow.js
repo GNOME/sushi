@@ -19,6 +19,7 @@ import {Renderer, isRendererReady, stopRenderer} from './renderer.js';
 import {setupActions} from '../util/action.js';
 import {Connection} from '../util/connection.js';
 import {isCancelledError, isGLibError, WrappedError} from '../util/error.js';
+import {weakCallback} from '../util/lifetime.js';
 import {SourceId} from '../util/source.js';
 import {ShyBin} from '../widgets/shyBin.js';
 
@@ -95,9 +96,13 @@ export class MainWindow extends Adw.ApplicationWindow {
         this._file = null;
 
         this._animating = 0;
-        this.#rendererSignals.connect_closure('ready', () => this.#embedRenderer(), false);
-        this.#rendererSignals.connect_closure('failed', (_, err) => this._reportError(err), false);
-        this.#rendererSignals.connect_closure('toast', (_, title) => this.showToast(title), false);
+        /* Avoid reference cycle by using weak callbacks */
+        this.#rendererSignals.connect_closure(
+            'ready', weakCallback(this, this.#embedRenderer), false);
+        this.#rendererSignals.connect_closure(
+            'failed', weakCallback(this, this.#onRendererFailed), false);
+        this.#rendererSignals.connect_closure(
+            'toast', weakCallback(this, this.#onRendererToast), false);
 
         this._hoverManager = new HoverManager(this._toolbar_view, this._titlebar);
 
@@ -171,6 +176,14 @@ export class MainWindow extends Adw.ApplicationWindow {
                 ACCEPTABLE_USER_ACTION_DELAY_IN_MS,
                 () => this.present());
         }
+    }
+
+    #onRendererFailed(_renderer, error) {
+        this._reportError(error);
+    }
+
+    #onRendererToast(_renderer, title) {
+        this.showToast(title);
     }
 
     #onIsActiveChanged = () => {
