@@ -11,6 +11,8 @@ import Graphene from 'gi://Graphene';
 import Gsk from 'gi://Gsk';
 import Gtk from 'gi://Gtk';
 
+import {weakCallback} from '../util/lifetime.js';
+
 // This file is a port of GNOME Music's CoverPaintable
 
 const RADIUS = 9;
@@ -198,7 +200,7 @@ export class CoverPaintable extends GObject.Object {
         const signalGroup = new GObject.SignalGroup();
         signalGroup.connect_closure(
             'notify::gtk-interface-color-scheme',
-            this._onInterfaceColorSchemeChanged.bind(this),
+            weakCallback(this, this._onInterfaceColorSchemeChanged),
             false);
         return signalGroup;
     }
