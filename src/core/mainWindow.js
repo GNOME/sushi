@@ -19,7 +19,7 @@ import {Renderer, isRendererReady, stopRenderer} from './renderer.js';
 import {setupActions} from '../util/action.js';
 import {Connection} from '../util/connection.js';
 import {isCancelledError, isGLibError, WrappedError} from '../util/error.js';
-import {weakCallback} from '../util/lifetime.js';
+import {disposeLater, weakCallback} from '../util/lifetime.js';
 import {SourceId} from '../util/source.js';
 import {ShyBin} from '../widgets/shyBin.js';
 
@@ -119,8 +119,8 @@ export class MainWindow extends Adw.ApplicationWindow {
         this.#loadingTimeoutId.remove();
         this.#presentTimeoutId.remove();
         this.#retrySetDefaultSizeTimeoutId.remove();
-        this._hoverManager.cleanup();
         this._fileQueryCancellable?.cancel();
+        disposeLater(this);
 
         return super.vfunc_close_request();
     }
