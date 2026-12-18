@@ -76,6 +76,8 @@ export const Klass = class ImageRenderer extends Adw.Bin {
 
     cleanup() {
         this._picture.set_paintable(null);
+        this._texture = null;
+        this._image = null;
     }
 
     async _loadFile(file) {
