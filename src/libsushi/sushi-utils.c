@@ -297,7 +297,13 @@ GFile *
 sushi_convert_libreoffice_finish (GAsyncResult *result,
                                   GError **error)
 {
-  return g_task_propagate_pointer (G_TASK (result), error);
+  GTask *task = G_TASK (result);
+  TaskData *data = g_task_get_task_data (task);
+
+  /* Caller will own converted file */
+  g_clear_pointer (&data->pdf_path, g_free);
+
+  return g_task_propagate_pointer (task, error);
 }
 
 /**
