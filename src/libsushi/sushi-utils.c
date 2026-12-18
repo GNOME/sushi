@@ -116,7 +116,7 @@ libreoffice_done_cb (GObject      *object,
                      GAsyncResult *res,
                      gpointer      user_data)
 {
-  GTask *task = user_data;
+  g_autoptr(GTask) task = user_data;
   g_autoptr(GError) error = NULL;
   TaskData *data = g_task_get_task_data (task);
   GSubprocess *subprocess = G_SUBPROCESS (object);
@@ -127,9 +127,13 @@ libreoffice_done_cb (GObject      *object,
       g_subprocess_force_exit (subprocess);
     else
       g_warning ("Error converting libreoffice file: %s", error->message);
-  }
 
-  g_task_return_pointer (task, g_file_new_for_path (data->pdf_path), g_object_unref);
+    g_task_return_error (task, g_steal_pointer (&error));
+  }
+  else
+  {
+    g_task_return_pointer (task, g_file_new_for_path (data->pdf_path), g_object_unref);
+  }
 }
 
 #define LIBREOFFICE_FLATPAK "org.libreoffice.LibreOffice"
@@ -265,10 +269,11 @@ load_libreoffice (GTask *task)
 
   if (error) {
     g_warning ("Error while spawning libreoffice: %s", error->message);
+    g_task_return_error (task, g_steal_pointer (&error));
     return;
   }
 
-  g_subprocess_wait_async (subprocess, cancellable, libreoffice_done_cb, task);
+  g_subprocess_wait_async (subprocess, cancellable, libreoffice_done_cb, g_object_ref (task));
 }
 
 void
@@ -277,7 +282,7 @@ sushi_convert_libreoffice (GFile               *file,
                            GAsyncReadyCallback  callback,
                            gpointer             user_data)
 {
-  GTask *task = g_task_new (NULL, cancellable, callback, user_data);
+  g_autoptr(GTask) task = g_task_new (NULL, cancellable, callback, user_data);
   g_task_set_source_tag (task, sushi_convert_libreoffice);
   TaskData *data = g_new0 (TaskData, 1);
   data->file = g_object_ref (file);
