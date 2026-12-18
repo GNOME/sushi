@@ -330,7 +330,6 @@ struct _SushiDiscoverer {
   GObject parent;
 
   GstDiscoverer *disco;
-  const GstTagList *tag_list;
 };
 
 G_DEFINE_TYPE(SushiDiscoverer, sushi_discoverer, G_TYPE_OBJECT)
@@ -347,9 +346,8 @@ discovered_cb (SushiDiscoverer   *self,
                GstDiscovererInfo *info,
                GError            *error)
 {
-  self->tag_list = gst_discoverer_info_get_tags (info);
-
-  g_signal_emit (self, disco_signals[TAGS_CHANGED], 0);
+  g_signal_emit (self, disco_signals[TAGS_CHANGED], 0,
+                 gst_discoverer_info_get_tags (info));
 }
 
 static void
@@ -365,12 +363,6 @@ sushi_discoverer_finalize (GObject *object)
   G_OBJECT_CLASS (sushi_discoverer_parent_class)->finalize (object);
 }
 
-const GstTagList *
-sushi_discoverer_get_tag_list (SushiDiscoverer *self)
-{
-  return self->tag_list;
-}
-
 static void
 sushi_discoverer_class_init (SushiDiscovererClass *klass)
 {
@@ -378,11 +370,19 @@ sushi_discoverer_class_init (SushiDiscovererClass *klass)
 
   object_class->finalize = sushi_discoverer_finalize;
 
+  gst_init_check (NULL, NULL, NULL);
+
+  /**
+   * SushiDiscoverer::tags-changed:
+   * @self: discoverer
+   * @tag_list: (nullable): tags of discovered file
+   */
   disco_signals[TAGS_CHANGED] = g_signal_new ("tags-changed",
                                               G_TYPE_FROM_CLASS (object_class),
                                               G_SIGNAL_RUN_LAST,
                                               0, NULL, NULL, NULL,
-                                              G_TYPE_NONE, 0);
+                                              G_TYPE_NONE, 1,
+                                              GST_TYPE_TAG_LIST);
 }
 
 static void
@@ -390,7 +390,6 @@ sushi_discoverer_init (SushiDiscoverer *self)
 {
   g_autoptr (GError) error = NULL;
 
-  gst_init_check (NULL, NULL, NULL);
   self->disco = gst_discoverer_new (GST_SECOND * 60, &error);
 
   if (error)

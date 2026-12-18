@@ -36,6 +36,5 @@ void           sushi_window_set_child_of_external (GtkWindow *window,
 gboolean       sushi_running_under_wayland (GdkDisplay *display);
 
 SushiDiscoverer * sushi_discoverer_new (const char *uri);
-const GstTagList * sushi_discoverer_get_tag_list (SushiDiscoverer *self);
 
 G_END_DECLS

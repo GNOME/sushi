@@ -154,10 +154,9 @@ export const Klass = class AudioRenderer extends Adw.Bin {
         this._discoverer = Sushi.Discoverer.new(file.get_uri());
         this._discoverer.connect_object(
             'tags-changed',
-            () => {
-                const tag_list = this._discoverer.get_tag_list();
-                if (tag_list)
-                    this._updateFromTags(tag_list);
+            (_discoverer, tagList) => {
+                if (tagList)
+                    this._updateFromTags(tagList);
             },
             this, GObject.ConnectFlags.DEFAULT
         );
