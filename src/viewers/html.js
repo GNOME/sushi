@@ -50,8 +50,10 @@ export const Klass = _isAvailable() ? class HTMLRenderer extends Gtk.Box {
         super(constructProperties);
         this.#file = file;
 
-        this._webView.connect('create', this._onCreate.bind(this));
-        this._webView.connect('decide-policy', this.#decidePolicy);
+        this._webView.connect_object('create', this._onCreate.bind(this),
+            this, GObject.ConnectFlags.DEFAULT);
+        this._webView.connect_object('decide-policy', this.#decidePolicy,
+            this, GObject.ConnectFlags.DEFAULT);
 
         this._onUserMessageReceived = this._onUserMessageReceived.bind(this);
 
@@ -59,14 +61,15 @@ export const Klass = _isAvailable() ? class HTMLRenderer extends Gtk.Box {
         const userMessageReceivedHandler = context.connect('user-message-received', this._onUserMessageReceived);
         this.connect('unmap', () => context.disconnect(userMessageReceivedHandler));
 
-        this._webView.connect('context-menu', this._onContextMenu.bind(this));
+        this._webView.connect_object('context-menu', this._onContextMenu.bind(this),
+            this, GObject.ConnectFlags.DEFAULT);
         if (pkg.name.endsWith('Devel'))
             this._enableDeveloperExtras();
 
         this._webView.load_uri(file.get_uri());
-        this._webView.connect('load-failed', (view, loadEvent, uri, error) => {
-            this.markFailed(error);
-        });
+        this._webView.connect_object('load-failed',
+            (_view, _event, _uri, error) => this.markFailed(error),
+            this, GObject.ConnectFlags.DEFAULT);
         this.markReady();
     }
 
