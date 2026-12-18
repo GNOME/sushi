@@ -40,6 +40,7 @@ export class HoverManager {
     cleanup() {
         this.#untrackRevealer();
         this.#revealTimeoutId.remove();
+        this._revealer = null;
     }
 
     setRevealer(revealer) {
