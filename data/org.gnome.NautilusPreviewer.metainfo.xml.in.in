@@ -22,7 +22,10 @@
     <keyword>preview</keyword>
   </keywords>
   <releases>
-    <release version="@release-version@" type="snapshot"/>
+    <!--NEXT_RELEASE_PLACEHOLDER-->
+    <release version="51.3" type="stable" date="2026-12-20">
+      <description><p>Various bug fixes</p></description>
+    </release>
     <release version="51.2" type="stable" date="2026-10-12">
       <description><p>Minor system integration fixes</p></description>
     </release>

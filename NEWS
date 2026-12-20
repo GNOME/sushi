@@ -1,3 +1,15 @@
+51.3
+====
+
+- Simplify flatpak manifest (Peter Eisenmann)
+- Fix some warnings, leaks and potential crashes (Corey Berla)
+- Make deep counts faster (Corey Berla)
+- Add filesystem permissions to Flatpak (Tau Gärtli)
+- Show error page on failed font load (Corey Berla)
+- Fix minimum size for some preview types (Tau Gärtli)
+- Add Maori translation (Aidan Tuhoro-Bell)
+- Translation updates (GNOME Translation Project contributors)
+
 51.2
 ====
 - Minor graphical app icon fixes (Peter Eisenmann)
