@@ -22,11 +22,6 @@
         "--filesystem=xdg-data/sushi:ro",
         "--filesystem=xdg-run/gvfsd"
     ],
-    "build-options": {
-        "build-args": [
-            "--share=network"
-        ]
-    },
     "modules": [
         {
             "name": "popplerdata",
