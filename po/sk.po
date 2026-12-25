@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sushi\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
-"POT-Creation-Date: 2026-10-12 19:54+0000\n"
-"PO-Revision-Date: 2020-10-25 15:17+0100\n"
+"POT-Creation-Date: 2026-09-25 15:00+0000\n"
+"PO-Revision-Date: 2026-08-27 17:04+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 2.4.1\n"
+"X-Generator: Poedit 3.9\n"
 
 #. overwrite
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:2
@@ -25,11 +25,15 @@ msgid "Sushi"
 msgstr "Sushi"
 
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:3
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:10
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:13
 msgid "Provide a facility for quickly viewing different kinds of files"
 msgstr "Poskytuje prostriedky na rýchle zobrazenie rôznych druhov súborov"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:12
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:11
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
+
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:15
 msgid ""
 "Sushi is a file previewer for the GNOME desktop environment. It is an "
 "independent component that integrates with GNOME Files (Nautilus)."
@@ -38,23 +42,23 @@ msgstr ""
 "súčasťou, ktorá je integrovaná do aplikácie Súbory prostredia GNOME "
 "(Nautilus)."
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:18
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
 msgid "nautilus"
 msgstr "nautilus"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:19
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
 msgid "sushi"
 msgstr "sushi"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:20
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:23
 msgid "view"
 msgstr "zobrazenie"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:24
 msgid "previewer"
 msgstr "zobrazovač náhľadov"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:25
 msgid "preview"
 msgstr "náhľad"
 
@@ -64,7 +68,7 @@ msgstr "Náhľad sa nepodarilo zobraziť"
 
 #: src/ui/error.blp:14
 msgid "Copy Full Error Message"
-msgstr "Skopírovať celé chybové hlásenie"
+msgstr "Kopírovať celú chybovú správu"
 
 #: src/ui/fallback.blp:29
 msgid "Size"
@@ -76,7 +80,7 @@ msgstr "Upravené"
 
 #: src/ui/html.blp:9
 msgid "Remote content is blocked to protect your privacy"
-msgstr "Vzdialený obsah je blokovaný na ochranu vášho súkromia"
+msgstr "Vzdialený obsah je zablokovaný na ochranu vášho súkromia"
 
 #: src/ui/html.blp:10
 msgid "_Show Remote Content"
