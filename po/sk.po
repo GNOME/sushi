@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sushi\n"
+"Project-Id-Version: sushi main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
 "POT-Creation-Date: 2026-09-25 15:00+0000\n"
-"PO-Revision-Date: 2026-08-27 17:04+0200\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 2.4.1\n"
 
 #. overwrite
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:2
@@ -27,7 +27,7 @@ msgstr "Sushi"
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:3
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:13
 msgid "Provide a facility for quickly viewing different kinds of files"
-msgstr "Poskytuje prostriedky na rýchle zobrazenie rôznych druhov súborov"
+msgstr "Umožňuje rýchlo zobraziť náhľad rôznych typov súborov"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:11
 msgid "The GNOME Project"
@@ -56,7 +56,7 @@ msgstr "zobrazenie"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:24
 msgid "previewer"
-msgstr "zobrazovač náhľadov"
+msgstr "prehliadač"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:25
 msgid "preview"
@@ -68,7 +68,7 @@ msgstr "Náhľad sa nepodarilo zobraziť"
 
 #: src/ui/error.blp:14
 msgid "Copy Full Error Message"
-msgstr "Kopírovať celú chybovú správu"
+msgstr "Skopírovať celé chybové hlásenie"
 
 #: src/ui/fallback.blp:29
 msgid "Size"
@@ -80,7 +80,7 @@ msgstr "Upravené"
 
 #: src/ui/html.blp:9
 msgid "Remote content is blocked to protect your privacy"
-msgstr "Vzdialený obsah je zablokovaný na ochranu vášho súkromia"
+msgstr "V záujme ochrany vášho súkromia je vzdialený obsah zablokovaný"
 
 #: src/ui/html.blp:10
 msgid "_Show Remote Content"
@@ -88,11 +88,11 @@ msgstr "_Zobraziť vzdialený obsah"
 
 #: src/ui/mainWindow.blp:17
 msgid "Toggle Fullscreen"
-msgstr "Prepnúť režim celej obrazovky"
+msgstr "Prepne režim celej obrazovky"
 
 #: src/ui/mainWindow.blp:24
 msgid "Open"
-msgstr "Otvoriť"
+msgstr "Otvorí súbor"
 
 #: src/ui/pdf.blp:58
 msgid "Previous Page"
@@ -120,7 +120,7 @@ msgstr[2] "%d položky"
 
 #: src/viewers/fallback.js:190
 msgid "Empty"
-msgstr "Prázdne"
+msgstr "Prázdny priečinok"
 
 #: src/viewers/pdf.js:115
 #, javascript-format
@@ -149,3 +149,65 @@ msgstr "%d. z %d"
 
 #~ msgid "Loading…"
 #~ msgstr "Načítava sa…"
+
+#: src/core/application.js:89
+#, javascript-format
+msgid "Moving “%s” to trash"
+msgstr "Presúva sa „%s“ do koša"
+
+#: src/core/mainWindow.js:146
+msgid "Trash"
+msgstr "Kôš"
+
+#: src/core/mainWindow.js:149
+msgid "Recent"
+msgstr "Nedávne"
+
+#: src/libsushi/sushi-font-loader.c:191
+msgid "Unknown Font"
+msgstr "Neznáme písmo"
+
+#: src/ui/fallback.blp:70
+msgid "–"
+msgstr "–"
+
+#: src/util/error.js:52
+msgid "Couldn't preview media, maybe a codec is missing"
+msgstr "Náhľad média sa nepodarilo zobraziť. Možno chýba kodek."
+
+#: src/util/error.js:54
+msgid "Couldn't read image file"
+msgstr "Súbor obrázka sa nepodarilo prečítať"
+
+#: src/viewers/fallback.js:233
+msgid "_Copy Full Error"
+msgstr "S_kopírovať celé chybové hlásenie"
+
+#: src/viewers/fallback.js:241
+msgid "Detailed file preview failed"
+msgstr "Podrobný náhľad súboru sa nepodarilo zobraziť"
+
+#: src/viewers/html.js:162
+msgid "Open in External App?"
+msgstr "Otvoriť v externej aplikácii?"
+
+#: src/viewers/html.js:163
+#, javascript-format
+msgid "Allow “%s” to open the “%s” link in an external app"
+msgstr "Povoliť súboru „%s“ otvoriť odkaz so schémou „%s“ v externej aplikácii?"
+
+#: src/viewers/html.js:165
+msgid "_Cancel"
+msgstr "_Zrušiť"
+
+#: src/viewers/html.js:166
+msgid "_Open Link"
+msgstr "_Otvoriť odkaz"
+
+#: src/viewers/image.js:70
+msgid "Image copied to clipboard"
+msgstr "Obrázok bol skopírovaný do schránky"
+
+#: src/viewers/pdf.js:95
+msgid "No pages found in document"
+msgstr "V dokumente sa nenašli žiadne strany"
