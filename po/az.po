@@ -1,7 +1,6 @@
 # Azerbaijani translation for sushi.
 # Copyright (C) 2025 sushi's COPYRIGHT HOLDER
 # This file is distributed under the same license as the sushi package.
-# Ramal Rəhimov <jhonaluman@gmail.com>, 2025.
 # Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
@@ -9,7 +8,7 @@ msgstr ""
 "Project-Id-Version: sushi master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
 "POT-Creation-Date: 2026-09-25 15:00+0000\n"
-"PO-Revision-Date: 2026-12-26 04:15+0300\n"
+"PO-Revision-Date: 2026-12-26 04:35+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
@@ -25,15 +24,15 @@ msgstr "Sushi"
 
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:3 data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:13
 msgid "Provide a facility for quickly viewing different kinds of files"
-msgstr "Müxtəlif növ fayllara sürətli baxış üçün imkan yaradır"
+msgstr "Müxtəlif növ fayllara tez baxmaq imkanı yaradır"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:11
 msgid "The GNOME Project"
-msgstr "GNOME Layihəsi"
+msgstr "GNOME layihəsi"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:15
 msgid "Sushi is a file previewer for the GNOME desktop environment. It is an independent component that integrates with GNOME Files (Nautilus)."
-msgstr "Sushi, GNOME masaüstü mühiti üçün fayl önbaxış vasitəsidir. Bu, GNOME Files (Nautilus) ilə inteqrasiya olunan müstəqil bir komponentdir."
+msgstr "Sushi GNOME masaüstü mühiti üçün fayl önizləyicisidir. O, GNOME Fayllar (Nautilus) ilə inteqrasiya olunan müstəqil komponentdir."
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
 msgid "nautilus"
@@ -118,17 +117,3 @@ msgstr "Boş"
 #, javascript-format
 msgid "%d of %d"
 msgstr "%d / %d"
-
-#~ msgid "Type"
-#~ msgstr "Növ"
-
-#~ msgid "Empty Folder"
-#~ msgstr "Boş Qovluq"
-
-#, javascript-format
-#~ msgid "Unable to display %s"
-#~ msgstr "%s Göstərmək mümkün deyil"
-
-#, javascript-format
-#~ msgid "Open With %s"
-#~ msgstr "İlə Aç %s"
