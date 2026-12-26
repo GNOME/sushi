@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sushi\n"
+"Project-Id-Version: sushi gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
 "POT-Creation-Date: 2026-10-12 19:54+0000\n"
-"PO-Revision-Date: 2020-10-25 15:17+0100\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -27,7 +27,7 @@ msgstr "Sushi"
 #: data/org.gnome.NautilusPreviewer.desktop.in.in:3
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:10
 msgid "Provide a facility for quickly viewing different kinds of files"
-msgstr "Poskytuje prostriedky na rýchle zobrazenie rôznych druhov súborov"
+msgstr "Umožňuje rýchlo zobraziť náhľad rôznych typov súborov"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:12
 msgid ""
@@ -52,7 +52,7 @@ msgstr "zobrazenie"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
 msgid "previewer"
-msgstr "zobrazovač náhľadov"
+msgstr "prehliadač"
 
 #: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
 msgid "preview"
@@ -76,7 +76,7 @@ msgstr "Upravené"
 
 #: src/ui/html.blp:9
 msgid "Remote content is blocked to protect your privacy"
-msgstr "Vzdialený obsah je blokovaný na ochranu vášho súkromia"
+msgstr "V záujme ochrany vášho súkromia je vzdialený obsah zablokovaný"
 
 #: src/ui/html.blp:10
 msgid "_Show Remote Content"
@@ -84,7 +84,7 @@ msgstr "_Zobraziť vzdialený obsah"
 
 #: src/ui/mainWindow.blp:17
 msgid "Toggle Fullscreen"
-msgstr "Prepnúť režim celej obrazovky"
+msgstr "Prepne režim celej obrazovky"
 
 #: src/ui/mainWindow.blp:24
 msgid "Open"
@@ -116,7 +116,7 @@ msgstr[2] "%d položky"
 
 #: src/viewers/fallback.js:190
 msgid "Empty"
-msgstr "Prázdne"
+msgstr "Prázdny priečinok"
 
 #: src/viewers/pdf.js:115
 #, javascript-format
