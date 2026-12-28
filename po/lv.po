@@ -7,54 +7,51 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
-"POT-Creation-Date: 2026-10-12 19:54+0000\n"
-"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"POT-Creation-Date: 2026-09-25 15:00+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
-"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
 "X-Generator: Poedit 3.10\n"
 
 #. overwrite
-#: data/org.gnome.NautilusPreviewer.desktop.in.in:2
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:9 src/core/main.js:31
+#: data/org.gnome.NautilusPreviewer.desktop.in.in:2 data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:9 src/core/main.js:31
 msgid "Sushi"
 msgstr "Suši"
 
-#: data/org.gnome.NautilusPreviewer.desktop.in.in:3
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:10
+#: data/org.gnome.NautilusPreviewer.desktop.in.in:3 data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:13
 msgid "Provide a facility for quickly viewing different kinds of files"
 msgstr "Nodrošina veidu, kā ātri apskatīt dažādas datnes"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:12
-msgid ""
-"Sushi is a file previewer for the GNOME desktop environment. It is an "
-"independent component that integrates with GNOME Files (Nautilus)."
-msgstr ""
-"Suši ir datņu priekšskatīšanas programma GNOME darbvirsmas videi. Tas ir "
-"neatkarīgs komponents, kas integrējas ar GNOME lietotni „Datnes” (Nautilus)."
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:11
+msgid "The GNOME Project"
+msgstr "GNOME projekts"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:18
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:15
+msgid "Sushi is a file previewer for the GNOME desktop environment. It is an independent component that integrates with GNOME Files (Nautilus)."
+msgstr "Suši ir datņu priekšskatīšanas programma GNOME darbvirsmas videi. Tas ir neatkarīgs komponents, kas integrējas ar GNOME lietotni „Datnes” (Nautilus)."
+
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
 msgid "nautilus"
 msgstr "nautilus"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:19
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
 msgid "sushi"
 msgstr "sushi"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:20
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:23
 msgid "view"
 msgstr "skatīt"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:24
 msgid "previewer"
 msgstr "priekšskatītājs"
 
-#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:25
 msgid "preview"
 msgstr "priekšskatījums"
 
