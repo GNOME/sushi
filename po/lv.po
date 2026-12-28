@@ -2,96 +2,123 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2019, 2021.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues\n"
-"POT-Creation-Date: 2020-10-22 14:15+0000\n"
-"PO-Revision-Date: 2021-03-07 21:00+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sushi/issues/\n"
+"POT-Creation-Date: 2026-10-12 19:54+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 19.12.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.NautilusPreviewer.appdata.xml.in:9
+#. overwrite
+#: data/org.gnome.NautilusPreviewer.desktop.in.in:2
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:9 src/core/main.js:31
 msgid "Sushi"
 msgstr "Suši"
 
-#: data/org.gnome.NautilusPreviewer.appdata.xml.in:10
+#: data/org.gnome.NautilusPreviewer.desktop.in.in:3
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:10
 msgid "Provide a facility for quickly viewing different kinds of files"
 msgstr "Nodrošina veidu, kā ātri apskatīt dažādas datnes"
 
-#: data/org.gnome.NautilusPreviewer.appdata.xml.in:12
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:12
 msgid ""
 "Sushi is a file previewer for the GNOME desktop environment. It is an "
 "independent component that integrates with GNOME Files (Nautilus)."
 msgstr ""
-"Sushi ir datņu priekšskatīšanas programma GNOME darbvirsmas videi. Tā ir"
-" neatkarīga komponente, kas integrējas ar GNOME Datnēm (Nautilus)."
+"Suši ir datņu priekšskatīšanas programma GNOME darbvirsmas videi. Tas ir "
+"neatkarīgs komponents, kas integrējas ar GNOME lietotni „Datnes” (Nautilus)."
 
-#: src/ui/fallbackRenderer.js:241
-msgid "Type"
-msgstr "Tips"
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:18
+msgid "nautilus"
+msgstr "nautilus"
 
-#: src/ui/fallbackRenderer.js:251
-#, javascript-format
-msgid "%d item"
-msgid_plural "%d items"
-msgstr[0] "%d vienums"
-msgstr[1] "%d vienumi"
-msgstr[2] "%d vienumu"
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:19
+msgid "sushi"
+msgstr "sushi"
 
-#: src/ui/fallbackRenderer.js:256
-msgid "Empty Folder"
-msgstr "Tukša mape"
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:20
+msgid "view"
+msgstr "skatīt"
 
-#: src/ui/fallbackRenderer.js:259
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:21
+msgid "previewer"
+msgstr "priekšskatītājs"
+
+#: data/org.gnome.NautilusPreviewer.metainfo.xml.in.in:22
+msgid "preview"
+msgstr "priekšskatījums"
+
+#: src/ui/error.blp:6
+msgid "Preview Failed"
+msgstr "Priekšskatījums neizdevās"
+
+#: src/ui/error.blp:14
+msgid "Copy Full Error Message"
+msgstr "Kopēt pilnu kļūdas ziņojumu"
+
+#: src/ui/fallback.blp:29
 msgid "Size"
 msgstr "Izmērs"
 
-#: src/ui/fallbackRenderer.js:264
+#: src/ui/fallback.blp:58
 msgid "Modified"
 msgstr "Mainīts"
 
-#. TRANSLATORS: This is a filename, e.g. "image.jpg"
-#: src/ui/mainWindow.js:90
-#, javascript-format
-msgid "Unable to display %s"
-msgstr "Nevarēja attēlot %s"
+#: src/ui/html.blp:9
+msgid "Remote content is blocked to protect your privacy"
+msgstr "Attālais saturs ir bloķēts, lai aizsargātu jūsu privātumu"
 
-#. TRANSLATORS: This is the display name of an application, e.g. "Open With Image Viewer"
-#: src/ui/mainWindow.js:342
-#, javascript-format
-msgid "Open With %s"
-msgstr "Atvērt ar %s"
+#: src/ui/html.blp:10
+msgid "_Show Remote Content"
+msgstr "_Rādīt attālo saturu"
 
-#: src/ui/mainWindow.js:348
+#: src/ui/mainWindow.blp:17
+msgid "Toggle Fullscreen"
+msgstr "Pārslēgt pilnekrāna režīmu"
+
+#: src/ui/mainWindow.blp:24
 msgid "Open"
 msgstr "Atvērt"
 
-#: src/viewers/audio.js:359
-msgid "from"
-msgstr "no"
+#: src/ui/pdf.blp:58
+msgid "Previous Page"
+msgstr "Iepriekšējā lappuse"
 
-#: src/viewers/audio.js:364
+#: src/ui/pdf.blp:80
+msgid "Next Page"
+msgstr "Nākamā lappuse"
+
+#: src/viewers/audio.js:272
 msgid "by"
 msgstr "izpilda"
 
-#: src/viewers/evince.js:94
+#: src/viewers/audio.js:277
+msgid "from"
+msgstr "no"
+
+#: src/viewers/fallback.js:185
+#, javascript-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d vienumu"
+msgstr[1] "%d vienums"
+msgstr[2] "%d vienumi"
+
+#: src/viewers/fallback.js:190
+msgid "Empty"
+msgstr "Tukšs"
+
+#: src/viewers/pdf.js:115
 #, javascript-format
 msgid "%d of %d"
 msgstr "%d no %d"
-
-#~ msgid "Client decoration"
-#~ msgstr "Klienta apdare"
-
-#~ msgid "Whether the window draws WM decorations itself"
-#~ msgstr "Vai logs pats zīmē pats savu LP apdari"
-
-#~ msgid "Loading…"
-#~ msgstr "Ielādē…"
